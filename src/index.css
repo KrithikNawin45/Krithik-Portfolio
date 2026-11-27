@@ -1,0 +1,23 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #101B3D;
+  color: #F4F5F8;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: #FFB547;
+  color: #101B3D;
+}
